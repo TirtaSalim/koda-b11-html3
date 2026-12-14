@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Survey Perokok</title>
+</head>
+<body>
+    
+        <div>
+            <label for="name">Siapa nama anda?</label>
+            <br>
+            <input type="text" id="name" name="name" required>
+        </div>
+        <div>
+            <label for="age">Berapa umur anda?</label>
+            <br>
+            <input type="number" id="age" name="age" min="1" max="120" required>
+        </div>
+        <div>
+            <p>Apa jenis kelamin anda?</p>
+            <input type="radio" id="gender1" name="gender" value="L" required>
+            <label for="gender1">Laki-Laki</label>
+            <input type="radio" id="gender2" name="gender" value="P">
+            <label for="gender2">Perempuan</label>
+        </div>
+        <div>
+            <p>Apakah anda perokok?</p>
+            <input type="radio" id="smoker1" name="smoker" value="Ya" required>
+            <label for="smoker1">Ya</label>
+            <input type="radio" id="smoker2" name="smoker" value="Tidak">
+            <label for="smoker2">Tidak</label>
+        </div>
+        <div>
+            <p>Jika anda perokok, rokok apa yang pernah anda coba?</p>
+            <input type="checkbox" id="smoke1" name="smoke[]" value="Gudang Garam Filter">
+            <label for="smoke1">Gudang Garam Filter</label>
+            <br>
+            <input type="checkbox" id="smoke2" name="smoke[]" value="Lucky Strike">
+            <label for="smoke2">Lucky Strike</label>
+            <br>
+            <input type="checkbox" id="smoke3" name="smoke[]" value="Marlboro">
+            <label for="smoke3">Marlboro</label>
+            <br>
+            <input type="checkbox" id="smoke4" name="smoke[]" value="Esse">
+            <label for="smoke4">Esse</label>
+        </div>
+        <div>
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+</body>
+</html>
