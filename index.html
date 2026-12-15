@@ -4,64 +4,74 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Form Survey Perokok</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Form Survey Perokok</h1>
-    <p><a href="dataSurvey.html">Lihat Hasil Data Survey →</a></p>
-
-    <form action="dataSurvey.html" method="get">
-        <div>
-            <label for="name">Siapa nama anda?</label>
-            <br>
-            <input type="text" id="name" name="name" required>
+    <div class="bungkus">
+        <div class="kotak">
+            <h1 class="judul">Form Survey Perokok</h1>
+            <p class="teks">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam, explicabo fugit? Non, mollitia eius ipsam sed accusantium in hic labore officia? Reprehenderit, blanditiis numquam quasi at facilis optio totam? Hic.</p>
         </div>
-        <br>
 
-        <div>
-            <label for="age">Berapa umur anda?</label>
-            <br>
-            <input type="number" id="age" name="age" min="1" max="120" required>
-        </div>
-        <br>
+        <form action="#" method="post">
+            <div class="kotak">
+                <p class="label"><label for="nama">Nama </label></p>
+                <input type="text" id="nama" name="nama" class="input-teks" placeholder="Jawaban Anda" required>
+            </div>
 
-        <div>
-            <p>Apa jenis kelamin anda?</p>
-            <input type="radio" id="gender1" name="gender" value="L" required>
-            <label for="gender1">Laki-Laki</label>
-            <input type="radio" id="gender2" name="gender" value="P">
-            <label for="gender2">Perempuan</label>
-        </div>
-        <br>
+            <div class="kotak">
+                <p class="label"><label for="umur">Umur </label></p>
+                <input type="number" id="umur" name="umur" class="input-teks" min="1" max="120" placeholder="Jawaban Anda" required>
+            </div>
 
-        <div>
-            <p>Apakah anda perokok?</p>
-            <input type="radio" id="smoker1" name="smoker" value="Ya" required>
-            <label for="smoker1">Ya</label>
-            <input type="radio" id="smoker2" name="smoker" value="Tidak">
-            <label for="smoker2">Tidak</label>
-        </div>
-        <br>
+            <div class="kotak">
+                <p class="label">Jenis Kelamin ?</p>
+                <div class="pilihan">
+                    <input type="checkbox" id="jk-laki" name="jenis_kelamin[]" value="Laki laki">
+                    <label for="jk-laki">Laki laki</label>
+                </div>
+                <div class="pilihan">
+                    <input type="checkbox" id="jk-perempuan" name="jenis_kelamin[]" value="Perempuan">
+                    <label for="jk-perempuan">Perempuan</label>
+                </div>
+            </div>
 
-        <div>
-            <p>Jika anda perokok, rokok apa yang pernah anda coba?</p>
-            <input type="checkbox" id="smoke1" name="smoke[]" value="Gudang Garam Filter">
-            <label for="smoke1">Gudang Garam Filter</label>
-            <br>
-            <input type="checkbox" id="smoke2" name="smoke[]" value="Lucky Strike">
-            <label for="smoke2">Lucky Strike</label>
-            <br>
-            <input type="checkbox" id="smoke3" name="smoke[]" value="Marlboro">
-            <label for="smoke3">Marlboro</label>
-            <br>
-            <input type="checkbox" id="smoke4" name="smoke[]" value="Esse">
-            <label for="smoke4">Esse</label>
-        </div>
-        <br>
+            <div class="kotak">
+                <p class="label">Apakah Anda Perokok? </p>
+                <div class="pilihan">
+                    <input type="radio" id="ya" name="perokok" value="Ya" required>
+                    <label for="ya">Ya</label>
+                </div>
+                <div class="pilihan">
+                    <input type="radio" id="tidak" name="perokok" value="Tidak">
+                    <label for="tidak">Tidak</label>
+                </div>
+            </div>
 
-        <div>
-            <button type="submit">Submit</button>
-            <button type="reset">Reset</button>
-        </div>
-    </form>
+            <div class="kotak">
+                <p class="label">Rokok yang Pernah Dicoba</p>
+                <div class="pilihan">
+                    <input type="checkbox" id="ggf" name="rokok[]" value="Gudang Garam Filter">
+                    <label for="ggf">Gudang Garam Filter</label>
+                </div>
+                <div class="pilihan">
+                    <input type="checkbox" id="marlboro" name="rokok[]" value="Marlboro">
+                    <label for="marlboro">Marlboro</label>
+                </div>
+                <div class="pilihan">
+                    <input type="checkbox" id="lucky" name="rokok[]" value="Lucky Strike">
+                    <label for="lucky">Lucky Strike</label>
+                </div>
+                <div class="pilihan">
+                    <input type="checkbox" id="esse" name="rokok[]" value="Esse">
+                    <label for="esse">Esse</label>
+                </div>
+            </div>
+
+            <button type="submit" class="tombol-kirim">Kirim</button>
+            <button type="reset" class="tombol-reset">Reset</button>
+              <p><a href="dataSurvey.html" class="link">Lihat Hasil Data Survey </a></p>
+        </form>
+    </div>
 </body>
 </html>

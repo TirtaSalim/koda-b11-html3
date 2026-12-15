@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: pink;
+    margin: 20px;
+}
+
+.bungkus {
+    max-width: 900px;
+    margin: auto;
+}
+
+.kotak {
+    background-color: #ffffff;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-top: #673ab7;
+}
+
+.judul {
+    margin-top: 0;
+    margin-bottom: 8px;
+    font-size: 24px;
+}
+
+.teks {
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.link {
+    color: #673ab7;
+    font-size: 14px;
+}
+
+.tabel {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    font-size: 14px;
+}
+
+.th,
+.td {
+    border: 1px solid #999999;
+    padding: 8px;
+    text-align: left;
+}
+
+.th {
+    background-color: #ede7f6;
+}
+
+.baris-genap {
+    background-color: #fafafa;
+}
