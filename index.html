@@ -6,17 +6,24 @@
     <title>Form Survey Perokok</title>
 </head>
 <body>
-    
+    <h1>Form Survey Perokok</h1>
+    <p><a href="dataSurvey.html">Lihat Hasil Data Survey →</a></p>
+
+    <form action="dataSurvey.html" method="get">
         <div>
             <label for="name">Siapa nama anda?</label>
             <br>
             <input type="text" id="name" name="name" required>
         </div>
+        <br>
+
         <div>
             <label for="age">Berapa umur anda?</label>
             <br>
             <input type="number" id="age" name="age" min="1" max="120" required>
         </div>
+        <br>
+
         <div>
             <p>Apa jenis kelamin anda?</p>
             <input type="radio" id="gender1" name="gender" value="L" required>
@@ -24,6 +31,8 @@
             <input type="radio" id="gender2" name="gender" value="P">
             <label for="gender2">Perempuan</label>
         </div>
+        <br>
+
         <div>
             <p>Apakah anda perokok?</p>
             <input type="radio" id="smoker1" name="smoker" value="Ya" required>
@@ -31,6 +40,8 @@
             <input type="radio" id="smoker2" name="smoker" value="Tidak">
             <label for="smoker2">Tidak</label>
         </div>
+        <br>
+
         <div>
             <p>Jika anda perokok, rokok apa yang pernah anda coba?</p>
             <input type="checkbox" id="smoke1" name="smoke[]" value="Gudang Garam Filter">
@@ -45,6 +56,8 @@
             <input type="checkbox" id="smoke4" name="smoke[]" value="Esse">
             <label for="smoke4">Esse</label>
         </div>
+        <br>
+
         <div>
             <button type="submit">Submit</button>
             <button type="reset">Reset</button>
