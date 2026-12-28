@@ -1,5 +1,4 @@
-# Form Survey perokok yang menyerupai google form 
+# making from tag html #
+making a survey form seriliaztion 
 
-![form survey1](image-2.png)
-![form survey2](image-3.png)
-
+<video controls src="20261228-0957-42.5463304.mp4" title="Title"></video>
