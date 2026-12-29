@@ -4,76 +4,77 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Form Survey Perokok</title>
-    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-    <div class="bungkus">
-        <div class="kotak">
-            <h1 class="judul">Form Survey Perokok</h1>
-            <p class="teks">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam, explicabo fugit? Non, mollitia eius ipsam sed accusantium in hic labore officia? Reprehenderit, blanditiis numquam quasi at facilis optio totam? Hic.</p>
+<body class="font-sans bg-pink-200 m-5">
+    <div class="max-w-xl mx-auto">
+        <div class="bg-white border border-purple-500 border-t-4 border-t-purple700 rounded-md p-5 mb-3">
+            <h1 class="mt-0 mb-2 text-2xl font-bold">Form Survey Perokok</h1>
+            <p class="mt-0 mb-2.5 text-sm">Lorem ipsum dolor sit amet consectetur adipisicing elit. Ullam, explicabo fugit? Non, mollitia eius ipsam sed accusantium in hic labore officia? Reprehenderit, blanditiis numquam quasi at facilis optio totam? Hic.</p>
         </div>
 
         <form action="#" method="post" id="formSurvey">
-            <div class="kotak">
-                <p class="label"><label for="nama">Nama </label></p>
-                <input type="text" id="nama" name="nama" class="input-teks" placeholder="Jawaban Anda" required>
+            <div class="bg-white border border-gray-300 border-t-2 border-t-purple-700 rounded-md p-5 mb-3">
+                <p class="font-bold text-sm mt-0 mb-2"><label for="nama">Nama</label></p>
+                <input type="text" id="nama" name="nama" class="w-full p-1.5 border-0 border-b border-gray-400 text-sm box-border focus:outline-none focus:border-purple-700" placeholder="Jawaban Anda" required>
             </div>
 
-            <div class="kotak">
-                <p class="label"><label for="umur">Umur </label></p>
-                <input type="number" id="umur" name="umur" class="input-teks" min="1" max="120" placeholder="Jawaban Anda" required>
+            <div class="bg-white border border-gray-300 border-t-2 border-t-purple-700 rounded-md p-5 mb-3">
+                <p class="font-bold text-sm mt-0 mb-2"><label for="umur">Umur</label></p>
+                <input type="number" id="umur" name="umur" class="w-full p-1.5 border-0 border-b border-gray-400 text-sm box-border focus:outline-none focus:border-purple-700" min="1" max="120" placeholder="Jawaban Anda" required>
             </div>
 
-            <div class="kotak">
-                <p class="label">Jenis Kelamin ?</p>
-                <div class="pilihan">
+            <div class="bg-white border border-gray-300 border-t-2 border-t-purple-700 rounded-md p-5 mb-3">
+                <p class="font-bold text-sm mt-0 mb-2">Jenis Kelamin ?</p>
+                <div class="my-1.5 text-sm">
                     <input type="checkbox" id="jk-laki" name="jenis_kelamin[]" value="Laki laki">
                     <label for="jk-laki">Laki laki</label>
                 </div>
-                <div class="pilihan">
+                <div class="my-1.5 text-sm">
                     <input type="checkbox" id="jk-perempuan" name="jenis_kelamin[]" value="Perempuan">
                     <label for="jk-perempuan">Perempuan</label>
                 </div>
             </div>
 
-            <div class="kotak">
-                <p class="label">Apakah Anda Perokok? </p>
-                <div class="pilihan">
+            <div class="bg-white border border-gray-300 border-t-2 border-t-purple-700 rounded-md p-5 mb-3">
+                <p class="font-bold text-[15px] mt-0 mb-2">Apakah Anda Perokok?</p>
+                <div class="my-1.5 text-sm">
                     <input type="radio" id="ya" name="perokok" value="Ya" required>
                     <label for="ya">Ya</label>
                 </div>
-                <div class="pilihan">
+                <div class="my-1.5 text-sm">
                     <input type="radio" id="tidak" name="perokok" value="Tidak">
                     <label for="tidak">Tidak</label>
                 </div>
             </div>
 
-            <div class="kotak">
-                <p class="label">Rokok yang Pernah Dicoba</p>
-                <div class="pilihan">
+            <div class="bg-white border border-gray-300 border-t-2 border-t-purple-700 rounded-md p-5 mb-3">
+                <p class="font-bold text-[15px] mt-0 mb-2">Rokok yang Pernah Dicoba</p>
+                <div class="my-1.5 text-sm">
                     <input type="checkbox" id="ggf" name="rokok[]" value="Gudang Garam Filter">
                     <label for="ggf">Gudang Garam Filter</label>
                 </div>
-                <div class="pilihan">
+                <div class="my-1.5 text-sm">
                     <input type="checkbox" id="marlboro" name="rokok[]" value="Marlboro">
                     <label for="marlboro">Marlboro</label>
                 </div>
-                <div class="pilihan">
+                <div class="my-1.5 text-sm">
                     <input type="checkbox" id="lucky" name="rokok[]" value="Lucky Strike">
                     <label for="lucky">Lucky Strike</label>
                 </div>
-                <div class="pilihan">
+                <div class="my-1.5 text-sm">
                     <input type="checkbox" id="esse" name="rokok[]" value="Esse">
                     <label for="esse">Esse</label>
                 </div>
             </div>
 
-            <button type="submit" class="tombol-kirim">Kirim</button>
-            <button type="reset" class="tombol-reset">Reset</button>
-              <p><a href="dataSurvey.html" class="link">Lihat Hasil Data Survey </a></p>
+            <button type="submit" class="bg-purple-700 text-white border-0 rounded px-4 py-2 text-sm cursor-pointer hover:bg-purple-800">Kirim</button>
+            <button type="reset" class="bg-gray-200 text-gray-800 border border-gray-400 rounded px-3.5 py-2 ml-1.5 text-sm cursor-pointer hover:bg-gray-300">Reset</button>
+            <p class="mt-3"><a href="dataSurvey.html" class="text-[#673ab7] text-sm hover:underline">Lihat Hasil Data Survey</a></p>
         </form>
     </div>
 
+    <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>

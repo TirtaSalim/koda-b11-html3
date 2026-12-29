@@ -1,4 +1,6 @@
-const dataMentah = [
+$(function() {
+
+const dataAwal = [
     ["Andi Pratama", "27", "Laki-Laki", "Ya", "Gudang Garam Filter, Marlboro"],
     ["Siti Rahmawati", "24", "Perempuan", "Tidak", "-"],
     ["Budi Santoso", "34", "Laki-Laki", "Ya", "Gudang Garam Filter, Lucky Strike, Marlboro"],
@@ -12,58 +14,30 @@ const dataMentah = [
     ["Diko", "37", "Laki-Laki", "Ya", "Esse"],
     ["Wahyu", "47", "Laki-Laki", "Ya", "Gudang Garam"],
     ["Alfandi", "57", "Laki-Laki", "Ya", "Lucky Strike"]
-];
+].map(([nama, umur, jenisKelamin, perokok,rokok]) => ({
+    nama,umur,jenisKelamin,perokok,rokok
 
-const kolom = ["nama", "umur", "jenisKelamin", "perokok", "rokok"];
-
-const dataAwal = dataMentah.map(function (baris) {
-    return Object.fromEntries(
-        kolom.map(function (namaKolom, idx) {
-            return [namaKolom, baris[idx]];
-        })
-    );
-});
-
-const isiTabel = document.getElementById("isiTabel");
-const teksNamaTerakhir = document.getElementById("namaTerakhir");
-const tombolReset = document.getElementById("resetData");
+}));
 
 const dataTersimpan = JSON.parse(window.localStorage.getItem("dataSurvey")) || [];
-const semuaData = dataAwal.concat(dataTersimpan);
+const semuaData = [...dataAwal, ...dataTersimpan]
+const rows = semuaData.map((item, i) => `
+<tr class="${(i+ 1) % 2 === 0 ? "baris-genap" : ""}">
+<td class="td">${i + 1} </td>
+<td class="td">${item.nama || "-"}</td>
+<td class="td">${item.umur || "-"}</td>
+<td class="td">${item.jenisKelamin || "-"}</td>
+<td class="td">${item.perokok || "-"}</td>
+<td class="td">${item.rokok || "-"}</td>
+</tr>
+`).join("");
 
-function buatSel(teks) {
-    const td = document.createElement("td");
-    td.className = "td";
-    td.textContent = teks;
-    return td;
-}
-if (isiTabel) {
-    for (let i = 0; i < semuaData.length; i++) {
-        const item = semuaData[i];
-        const tr = document.createElement("tr");
+$("#isiTabel").html(rows);
 
-        if ((i + 1) % 2 === 0) {
-            tr.className = "baris-genap";
-        }
-        tr.appendChild(buatSel(i + 1));
-
-        const nilaiPerKolom = {};
-        for (const [key, val] of Object.entries(item)) {
-            nilaiPerKolom[key] = val;
-        }
-        for (const namaKolom of kolom) {
-            tr.appendChild(buatSel(nilaiPerKolom[namaKolom] || "-"));
-        }
-        isiTabel.appendChild(tr);
-    }
+const namaTerakhir = localStorage.getItem("namaTerakhir") || semuaData[semuaData.length - 1]?.nama;
+if (namaTerakhir) {
+    $("#namaTerakhir").text("Pengirim terakhir: " + namaTerakhir);
 }
 
-if (teksNamaTerakhir) {
-    const namaTerakhir = window.localStorage.getItem("namaTerakhir");
-    if (namaTerakhir) {
-        teksNamaTerakhir.textContent = "Pengirim terakhir: " + namaTerakhir;
-    } else if (semuaData.length > 0) {
-        teksNamaTerakhir.textContent = "Pengirim terakhir: " + semuaData[semuaData.length - 1].nama;
-    }
-}
 
+});
